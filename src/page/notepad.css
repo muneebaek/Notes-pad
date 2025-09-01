@@ -1,0 +1,100 @@
+.note-pad {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #164123;
+  width: 500px;
+  height: auto;
+  margin-top: 100px;
+  padding: 30px;
+  border: none;
+  border-radius: 10px;
+}
+
+.note-pad .container h1 {
+  color: #fff;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.note-pad .container .type-notes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.note-pad .container .type-notes input {
+  width: 300px;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.note-pad .container .type-notes input:focus {
+  box-shadow: 2px 4px 5px rgba(36, 35, 38, 0.4);
+}
+
+.note-pad .container .type-notes Button {
+  padding: 12px 10px;
+  font-size: 16px;
+  background-color: #fff;
+  color: #0b0a0a;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.note-pad .container .type-notes Button:hover {
+  background-color: gray;
+  color: #fff;
+}
+
+.note-pad .container .note-list {
+  margin-top: 0;
+}
+
+.note-pad .container .note-list li {
+  margin-bottom: 20px;
+  background-color: #0f0f0f;
+  border: none;
+  color: #fff;
+  width: 400px;
+  border-radius: 6px;
+  padding: 10px 10px;
+  list-style: none;
+}
+
+.d-inline-block-svg svg {
+  display: inline-block;
+}
+
+.list {
+  display: flex;
+}
+
+.note-list {
+  flex: 1;
+}
+
+.icons {
+  margin-left: 15px;
+  font-size: 18px;
+}
+
+#delete {
+  color: red;
+}
